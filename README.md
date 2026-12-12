@@ -78,7 +78,7 @@ _Auto-updated daily by GitHub Actions. Sorted by target repository stars and exc
 
 - [chartjs/Chart.js #12264](https://github.com/chartjs/Chart.js/pull/12264) - fix(types): allow skipNull on bar datasets. _(67.9k stars)_
 - [docsifyjs/docsify #2740](https://github.com/docsifyjs/docsify/pull/2740) - fix(a11y): preserve sidebar focus after navigation. _(31.6k stars)_
-- [celery/celery #10321](https://github.com/celery/celery/pull/10321) - Skip empty groups in chains. _(29.3k stars)_
+- [celery/celery #10321](https://github.com/celery/celery/pull/10321) - Skip empty groups in chains. _(29.4k stars)_
 
 **Open / Under Review**
 
@@ -87,7 +87,7 @@ _Auto-updated daily by GitHub Actions. Sorted by target repository stars and exc
 - [anuraghazra/github-readme-stats #4893](https://github.com/anuraghazra/github-readme-stats/pull/4893) - fix: count reviewed PRs across all time. _(79.8k stars)_
 - [nektos/act #6099](https://github.com/nektos/act/pull/6099) - fix: accept raw artifact upload signatures. _(72.9k stars)_
 - [protocolbuffers/protobuf #27804](https://github.com/protocolbuffers/protobuf/pull/27804) - Avoid bash for protoc authenticity checks on Windows. _(72.2k stars)_
-- [starship/starship #7493](https://github.com/starship/starship/pull/7493) - fix(bash): clear status after empty command. _(61.3k stars)_
+- [starship/starship #7493](https://github.com/starship/starship/pull/7493) - fix(bash): clear status after empty command. _(61.2k stars)_
 <!-- OSS_PR_HIGHLIGHTS_END -->
 
 ---
