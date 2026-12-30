@@ -78,7 +78,7 @@ _Auto-updated daily by GitHub Actions. Sorted by target repository stars and exc
 
 - [chartjs/Chart.js #12264](https://github.com/chartjs/Chart.js/pull/12264) - fix(types): allow skipNull on bar datasets. _(67.9k stars)_
 - [docsifyjs/docsify #2740](https://github.com/docsifyjs/docsify/pull/2740) - fix(a11y): preserve sidebar focus after navigation. _(31.6k stars)_
-- [celery/celery #10321](https://github.com/celery/celery/pull/10321) - Skip empty groups in chains. _(29.5k stars)_
+- [celery/celery #10321](https://github.com/celery/celery/pull/10321) - Skip empty groups in chains. _(29.4k stars)_
 
 **Open / Under Review**
 
